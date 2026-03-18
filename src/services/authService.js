@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "https://server2-ql2m.onrender.com/api/auth";
+const API_URL = "https://server1-node.onrender.com/api/auth";
 
 
 export const registerUser = async (userData) => {
